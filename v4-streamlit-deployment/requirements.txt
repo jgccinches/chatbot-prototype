@@ -1,0 +1,13 @@
+chromadb==0.5.3
+cohere==5.6.2
+langchain==0.2.11
+langchain_chroma==0.1.2
+langchain_cohere==0.2.0
+langchain_community==0.2.10
+langchain_core==0.2.26
+langchain_huggingface==0.0.3
+PyYAML==6.0.1
+PyYAML==6.0.1
+streamlit==1.37.0
+streamlit_authenticator==0.3.3
+tenacity==8.4.2

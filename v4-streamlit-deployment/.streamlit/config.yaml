@@ -1,0 +1,9 @@
+credentials:
+  usernames:
+    ibpapresearch:
+      name: 'IBPAP Research'
+      password: '$2b$12$Dt7Fa4wvuqAqwU/VK8G35.ATZRKac/UJSeeEV.jtLINywJD/kElQq'
+cookie:
+  expiry_days: 0
+  key: 'rese@rch'
+  name: 'ibpap_chatbot'
